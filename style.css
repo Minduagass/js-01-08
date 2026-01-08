@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+}
+
+.section-wrapper {
+  margin: 0 auto;
+  max-width: 1600px;
+}
+
+.header-wrapper {
+  background-color: antiquewhite;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  align-items: center;
+}
+
+.header-wrapper nav ul {
+  list-style: none;
+}
+
+.header-wrapper a {
+  text-decoration: none;
+  font-weight: 600;
+  color: black;
+}
+
+.recipes-wrapper,
+.recipe-wrapper,
+.form-wrapper {
+  background-color: aliceblue;
+}
+
+#recipes,
+#recipe {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  border: 2px solid black;
+  border-radius: 2rem;
+  padding: 2rem;
+  width: 100%;
+}
+
+.card img {
+  border-radius: 2rem;
+  width: 80%;
+}
+
+a.card {
+  text-decoration: none;
+  color: black;
+}
+
+button {
+  padding: 0.3rem 0.6rem;
+  width: fit-content;
+  border-radius: 0.3rem;
+  background-color: rgb(231, 139, 28);
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.form input {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 1rem;
+  width: 50%;
+}
+
+.form textarea {
+  width: 50%;
+  height: 200px;
+  resize: none;
+  padding: 0.5rem 1rem;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
